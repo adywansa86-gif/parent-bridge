@@ -4,16 +4,20 @@
 
 **Part of Wansa Learning Universe · IBM AI Builders Challenge – AI for Good**
 
-Parent Bridge helps busy parents talk with their children about what they learned at school, in one short conversation each evening.
+Parent Bridge helps busy parents talk with their children about what they learned at school, in one short conversation each evening. It was built by a teacher, with IBM Bob, to close a gap found in real classroom data.
 
 **Live demo:** https://parent-bridge.pages.dev
 (Works on phone and laptop. Voice answer works best in Chrome.)
 
 ---
 
+## Why I built this
+
+My name is Ady Saputra Wansa. I am not a programmer; I am a teacher and the founder of Wansa School in South Halmahera, a remote region of North Maluku in eastern Indonesia. I built **Wansa Universe**, a free set of learning games for math, Indonesian language, and science. Since we shared it on October 27, 2026, about **460 students from 208 schools** in 57 regencies and cities across 24 provinces have played it. That real data showed me a gap that no game can close: a game tells us who played, not who understood. And parents never see that information at all.
+
 ## The problem
 
-At Wansa School in Halmahera Selatan, Indonesia, many parents work long hours. They want to help their children learn, but they do not know *what* their child learned today or *what to ask*. Teachers also cannot see, every day, which students need help.
+Most parents in South Halmahera work long, physical jobs: farming, fishing, and small trade. They want to help their children learn, but they do not know *what* their child learned today or *what to ask*. Teachers also cannot see, every day, which students need help.
 
 ## Challenge theme
 
@@ -134,7 +138,7 @@ Open `index.html` in a browser, or visit the live demo. The voice button needs a
 
 ## About
 
-Made by Ady Saputra Wansa, owner of **Wansa School**, Halmahera Selatan, Indonesia.
+Made by Ady Saputra Wansa, teacher and founder of **Wansa School**, South Halmahera, Indonesia.
 Wansa School's free learning game, **Wansa Universe**, is already played by students across Indonesia. Parent Bridge is the next step: bringing that learning home to parents.
 
 *"Dari Halmahera, untuk dunia."*
